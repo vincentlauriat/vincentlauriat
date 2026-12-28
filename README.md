@@ -69,17 +69,17 @@
 - **[ZendureCloud](https://github.com/vincentlauriat/ZendureCloud)** — exploratory dashboard for the Zendure Cloud API (SolarFlow, Hyper, AIO)
 - **[HaywardMonitor](https://github.com/vincentlauriat/HaywardMonitor)** — monitor and control a Hayward AquaRite / Sugar Valley NeoPool pool system
 - **[ClimCorse](https://github.com/vincentlauriat/ClimCorse)** — control Panasonic air conditioners through Comfort Cloud · *build from source*
-- **[EufyGuard](https://github.com/vincentlauriat/EufyGuard)** — Eufy camera surveillance with a local AI monitoring agent: live view, timeline, chat
+- **[EufyGuard](https://github.com/vincentlauriat/EufyGuard)** — Eufy camera surveillance with an AI monitoring agent (Claude API): live view, timeline, chat
 - **[MeteoStation](https://github.com/vincentlauriat/MeteoStation)** — mirrors a Bresser 7-in-1 weather console; the app *is* the weather server, no cloud, no account
 - **[StarlinkInfos](https://github.com/vincentlauriat/StarlinkInfos)** — Starlink dish dashboard over the local gRPC API, plus news & launches
-- **[3D Scanner](https://github.com/vincentlauriat/3DScanner)** — scan rooms with the iPhone LiDAR, get dimensioned 2D plans and 3D models, export to PDF, DXF, USDZ, OBJ · [landing page](https://vincentlauriat.github.io/3DScanner/)
+- **[3D Scanner](https://github.com/vincentlauriat/3DScanner)** — scan rooms with the iPhone LiDAR, get dimensioned 2D plans and 3D models, export to PDF, DXF, USDZ, OBJ · [landing page](https://vincentlauriat.github.io/3DScanner/) · *Mac app as DMG, iPhone app: build from source*
 
 </details>
 
 <details open>
 <summary><b>Information, notes &amp; AI</b></summary>
 
-- **[MailClassification](https://github.com/vincentlauriat/MailClassification.jev)** — sorts Outlook, Gmail and IMAP mailboxes by what messages *mean*: preview by default, hard cost cap · C# / .NET 10 · [landing page](https://vincentlauriat.github.io/MailClassification.jev/)
+- **[MailClassification](https://github.com/vincentlauriat/MailClassification.jev)** — sorts Outlook, Gmail and IMAP mailboxes by what messages *mean*: preview by default, hard cost cap · C# / .NET 10 · [landing page](https://vincentlauriat.github.io/MailClassification.jev/) · *build from source*
 - **[NotionDoc](https://github.com/vincentlauriat/NotionDoc)** — CLI that syncs local Markdown, Excel and PDF files to Notion pages
 - **[plaud-companion](https://github.com/vincentlauriat/plaud-companion)** — read and sync Plaud voice notes, push them to Notion
 - **[Looki pour Mac](https://github.com/vincentlauriat/LookiMac)** — review, search and archive the moments of a Looki L1 wearable camera
@@ -102,7 +102,7 @@
 </details>
 
 <details open>
-<summary><b>Published as Smart Colibri</b></summary>
+<summary><b>App Store &amp; Smart Colibri</b></summary>
 
 - **[Cockpit for Claude](https://smartcolibri.github.io/ClaudeCockpit/)** — Claude Code cost, sessions and skills in one place · [Mac App Store](https://apps.apple.com/app/id6821521230)
 - **[NetDisco](https://vincentlauriat.github.io/NetDisco/)** — measures a failing connection and names the likely cause · [Mac App Store](https://apps.apple.com/app/id6758682809)
@@ -132,4 +132,4 @@ XcodeGen · Developer ID signing · Apple notarization · Sparkle auto-updates �
 
 ---
 
-<sub>Mac apps with a release ship as a DMG on their Releases page — the table above links straight to the latest one. Found a bug? Open an issue, I read them.</sub>
+<sub>Mac apps with a release ship as a DMG on their Releases page — the Featured table links straight to the latest one for the apps it lists. Found a bug? Open an issue, I read them.</sub>
